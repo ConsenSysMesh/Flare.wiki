@@ -9,4 +9,4 @@ Proovably correct computation is a hard problem, we have not yet determined the 
 
 Nodes have their own interface for monitoring and interacting with the rest of Flare. Links for usage and development are in the sidebar. Nodes use ports 35384 and 35275 by default.
 
-Flareth is a frontend for the smart contract that links together all the nodes in the system. This contract is powered by Ξthereum, therefore it's not neccessary to use Flareth to interact with it. Even so we are providing this interface in case you don't feel like writing your own.
+Flareth is a frontend for the smart contract that links together all the nodes in the system. This contract is powered by Ξthereum, therefore it's not neccessary to use Flareth to interact with it. Even so we are providing [this interface](https://flareth.meteor.com) in case you don't feel like writing your own. 
