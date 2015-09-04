@@ -25,7 +25,9 @@ This is how nodes are notified of and assigned to a dapp. Parameters are:
 what constitutes a _unit_ of work has not yet been defined
 
 _to be implemented:_
+
 **IPFS Hash** the ipfs hash of the spark JAR.
+
 **Class** class that should be called in the JAR
 
 ##View DApps
