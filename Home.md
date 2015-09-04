@@ -5,6 +5,8 @@ We use multiple frameworks and languages in this program. Some reference materia
 ##Status
 Proovably correct computation is a hard problem, we have not yet determined the most efficient design. We do know that it will be built using the Ξthereum Virtual Machine and integrated as an extra verification before payment in contracts. The current system should only be used in small semi-trusted environments.
 
+We do not have any Windows support.
+
 #Components
 
 Nodes have their own interface for monitoring and interacting with the rest of Flare. Links for usage and development are in the sidebar. Nodes use ports 35384 and 35275 by default.
