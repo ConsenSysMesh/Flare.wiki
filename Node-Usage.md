@@ -6,7 +6,7 @@ Future implementations may provide more commands but now there are only two. `st
 Homepage. It displays a brief overview of the status of Spark, Cassandra, and IPFS, three technologies core to Flare's operation.
 
 ##Connections
-n display of the currently connected peers for Spark Cassandra and IPFS.
+An display of the currently connected peers for Spark Cassandra and IPFS.
 
 ##Submit
 From here users upload a JAR for processing via Spark. The file is uploaded to IPFS and the IPFS filename is returned here. Save this hash, at this point nodes do not know about your dapp! Read [Flareth Usage]() for instructions on submitting your dapp to the rest of the network.
