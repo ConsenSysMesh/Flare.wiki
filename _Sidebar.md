@@ -1,8 +1,8 @@
 ### Basics
 - [Home](https://github.com/Consensys/Flare/wiki/)
 - [Setup]()
-- [Node Usage]()
-- [Flareth Usage]()
+- [Node Usage](https://github.com/ConsenSys/Flare/wiki/Node-Usage)
+- [Flareth Usage](https://github.com/ConsenSys/Flare/wiki/Flareth-Usage)
 - [Coniguration File Example](https://github.com/ConsenSys/Flare/wiki/Example-Configuation-File)
 
 ###ÐΞV Details
