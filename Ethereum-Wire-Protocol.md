@@ -5,6 +5,7 @@ While Flare uses go as a system controller for Nodes, the primary library for in
 This is the first thing sent from the controller to the ethereum handler and it allows the handler to define variables needed for furthur action.
 
 `flag: "init"`, `privateKey:` string, `ident:` string, `coinbase:` string, `contract:` string
+
 * `flag` must be the string `init`
 * `privateKey` is a 64 byte ethereum private key that can be used to sign transactions from `coinbase`
 * `ident` is a unique node identifier
@@ -16,5 +17,6 @@ This is the first thing sent from the controller to the ethereum handler and it 
 The handler asynchronously accepts messages for new operations that the node has completed.
 
 `flag: "processPayment"`, `operations:` uint
-*`flag` must be the string `processPayment`
+
+* `flag` must be the string `processPayment`
 * `operations` is the number of computations a node has done and is requesting payment for
