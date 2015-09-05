@@ -6,6 +6,7 @@
 - [Coniguration File Example](https://github.com/ConsenSys/Flare/wiki/Example-Configuation-File)
 
 ###ÐΞV Details
+- [Setup](https://github.com/ConsenSys/Flare/wiki/Developer-Setup)
 ####Node
 - [Controller-Ethereum Wire Protocol](https://github.com/ConsenSys/Flare/wiki/Ethereum-Wire-Protocol)
 - [Controller-Frontend Wire Protocol](https://github.com/ConsenSys/Flare/wiki/Frontend-Wire-Protocol)
