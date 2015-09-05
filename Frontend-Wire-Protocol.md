@@ -42,6 +42,7 @@ _Controller -> Frontend_
 `flag: "log"`, `type:` string, `success:` bool
 * `flag`: must be the string "log"
 * `type`: is the type of log. must be one of `tracing`, `session`, `spark`, `sparkUI`
+* `success:` is a truthy representing whether retrieval succeeded or failed
 
 ####Requesting Logs
 _Frontend -> Controller_
@@ -54,6 +55,7 @@ _Controller -> Frontend_
 `flag: "log"`, `type:` string, `success:` bool
 * `flag`: must be the string "log"
 * `type`: is the type of log. must be one of `tracing`, `session`, `spark`, `sparkUI`
+* `success:` is a truthy representing whether retrieval succeeded or failed
 
 ##Cassandra
 ####Cassandra Info
@@ -77,7 +79,8 @@ _Controller -> Frontend_
 * `text` is the ouput from running `cassandra nodetool ring`
 
 ##IPFS
-Upload JAR _implementation pending_
+####Upload JAR
+_implementation pending_
 
 _Frontend -> Controller_
 
@@ -86,3 +89,12 @@ _Frontend -> Controller_
 * `flag` must be the string `sparkSubmit`
 * `id` an identifier for this submission which will be sent back with any status updates
 * `name` the full path+name of the file to upload on the system
+
+_Controller -> Frontend_
+
+`flag: "sparkSubmit"`, `id:` string, `name:` string, `success:` bool
+
+* `flag` must be the string `sparkSubmit`
+* `id` an identifier for this submission which will be sent back with any status updates
+* `name` the full path+name of the file to upload on the system
+* `success:` is a truthy representing whether submission succeeded or failed
