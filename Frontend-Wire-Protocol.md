@@ -11,60 +11,77 @@ _Controller -> Frontend_
 * `flag` must be the string `config`
 * `text` json representing the config file
 
-**Setting Config**
-
+####Setting Config
+_Frontend -> Controller_
 
 `flag: "setConfig"`, `text:` string
 
 * `flag` must be the string `setConfig`
 * `text` is a json string of the new configuration file
 
-**Get Config** _deprecated_ _Frontend -> Controller_
+####Get Config
+_deprecated, updates to the config file are now sent automatically_ 
 
-_Updates to the config file are now sent automatically_ 
+_Frontend -> Controller_
 
 `flag: "getConfig"`
 
 * `flag` must be the string `getConfig`
 
-Returns **Sending Config**
+_Controller -> Frontend_
 
-****************************************************************
-**Cassandra Info** _Controller -> Frontend_
+`flag: "config"`, `text:` string
 
+* `flag` must be the string `config`
+* `text` json representing the config file
+
+##Log Operations
+####Returning Logs
+_Controller -> Frontend_
+
+`flag: "log"`, `type:` string, `success:` bool
+* `flag`: must be the string "log"
+* `type`: is the type of log. must be one of `tracing`, `session`, `spark`, `sparkUI`
+
+####Requesting Logs
+_Frontend -> Controller_
+
+`flag: "getLog"`, `type:` string
+* `type`: is the type of log. must be one of `tracing`, `session`, `spark`, `sparkUI`
+
+_Controller -> Frontend_
+
+`flag: "log"`, `type:` string, `success:` bool
+* `flag`: must be the string "log"
+* `type`: is the type of log. must be one of `tracing`, `session`, `spark`, `sparkUI`
+
+##Cassandra
+####Cassandra Info
 the controller regularly polls cassandra for node info and if new data exists sends it to the frontend
+
+ _Controller -> Frontend_
 
 `flag: "cassandraNodeInfo"`, `text:` string
 
 * `flag` must be the string `cassandraNodeInfo`
 * `text` is the ouput from running `cassandra nodetool info`
 
-**Cassandra Ring**_Controller -> Frontend_
-
+####Cassandra Ring
 the controller regularly polls cassandra for the node ring and if new data exists sends it to the frontend
+
+_Controller -> Frontend_
 
 `flag: "cassandraNodeRing"`, `text:` string
 
 * `flag` must be the string `cassandraNodeRing`
 * `text` is the ouput from running `cassandra nodetool ring`
 
-****************************************************************
-###Log Operations
+##IPFS
+Upload JAR _implementation pending_
 
-**Returning Logs**
-`flag: "log"`, `type:` string, `success:` bool
-* `flag`: must be the string "log"
-* `type`: is the type of log. must be one of `tracing`, `session`, `spark`, `sparkUI`
+_Frontend -> Controller_
 
-**Requesting Logs**
-`flag: "getLog"`, `type:` string
-* `type`: is the type of log. must be one of `tracing`, `session`, `spark`, `sparkUI`
-
-****************************************************************
-**Upload JAR** _implementation pending_
-`flag: "sparkSubmit"`, `id:` string, 
-
-`name:` string
+`flag: "sparkSubmit"`, `id:` string, `name:` string
 
 * `flag` must be the string `sparkSubmit`
 * `id` an identifier for this submission which will be sent back with any status updates
