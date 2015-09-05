@@ -49,3 +49,5 @@ Meteor has instructions on their [website](https://www.meteor.com/install)
 The last step is setting the FLARECONF environment variable to the location of your configuration file. On linux you can set this variable in you .bashrc or .zshrc file.
 
 `export FLARECONF=<path>/flareConfig.json`
+
+_One day this setup process will be bundled into a docker for easy execution._
