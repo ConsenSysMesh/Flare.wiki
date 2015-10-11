@@ -84,7 +84,7 @@ _implementation pending_
 
 _Frontend -> Controller_
 
-`flag: "sparkSubmit"`, `id:` string, `name:` string
+`flag: "submit"`, `id:` string, `name:` string
 
 * `flag` must be the string `sparkSubmit`
 * `id` an identifier for this submission which will be sent back with any status updates
@@ -92,7 +92,7 @@ _Frontend -> Controller_
 
 _Controller -> Frontend_
 
-`flag: "sparkSubmit"`, `id:` string, `name:` string, `success:` bool
+`flag: "submit"`, `id:` string, `name:` string, `success:` bool
 
 * `flag` must be the string `sparkSubmit`
 * `id` an identifier for this submission which will be sent back with any status updates
