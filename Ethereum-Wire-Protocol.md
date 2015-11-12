@@ -2,7 +2,7 @@ While Flare uses go as a system controller for Nodes, the primary library for in
 
 **Initialization** 
 
-This is the first thing sent from the controller to the ethereum handler and it allows the handler to define variables needed for furthur action.
+This is the first thing sent from the controller to the ethereum handler and it allows the handler to define variables needed for further action.
 
 `flag: "init"`, `privateKey:` string, `ident:` string, `coinbase:` string, `contract:` string
 
