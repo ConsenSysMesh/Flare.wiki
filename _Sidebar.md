@@ -3,7 +3,7 @@
 - [Setup](https://github.com/ConsenSys/Flare/wiki/Setup)
 - [Node Usage](https://github.com/ConsenSys/Flare/wiki/Node-Usage)
 - [Flareth Usage](https://github.com/ConsenSys/Flare/wiki/Flareth-Usage)
-- [Coniguration File Example](https://github.com/ConsenSys/Flare/wiki/Example-Configuation-File)
+- [Configuration File Example](https://github.com/ConsenSys/Flare/wiki/Example-Configuation-File)
 
 ###ÐΞV Details
 - [Setup](https://github.com/ConsenSys/Flare/wiki/Developer-Setup)
