@@ -30,6 +30,8 @@ Isn't this wonderful, Cassandra is another that just needs to be downloaded. Use
 `wget http://apache.arvixe.com//cassandra/2.2.1/apache-cassandra-2.2.1-bin.tar.gz`
 `tar xvf apache-cassandra-2.2.1-bin.tar.gz`
 
+>Cassandra requires the Java JRE to function. Most likely you already have this, but otherwise DuckDuckGo instructions for installation on your system.
+
 <h4><ol start="4">
   <li>Install IPFS</li>
 </ol></h4>
