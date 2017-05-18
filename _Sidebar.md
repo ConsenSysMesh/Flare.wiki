@@ -5,18 +5,18 @@
 - [Flareth Usage](https://github.com/ConsenSys/Flare/wiki/Flareth-Usage)
 - [Configuration File Example](https://github.com/ConsenSys/Flare/wiki/Example-Configuation-File)
 
-###ÐΞV Details
+### ÐΞV Details
 - [Setup](https://github.com/ConsenSys/Flare/wiki/Developer-Setup)
 
-####Node
+#### Node
 - [Controller-Ethereum Wire Protocol](https://github.com/ConsenSys/Flare/wiki/Ethereum-Wire-Protocol)
 - [Controller-Frontend Wire Protocol](https://github.com/ConsenSys/Flare/wiki/Frontend-Wire-Protocol)
 
-####Flareth
+#### Flareth
 - [Smart Contract Backend](https://github.com/ConsenSys/Flare/wiki/Smart-Contract-Backend)
 - [Frontend](https://github.com/ConsenSys/Flare/wiki/Smart-Contract-Frontend)
 
-###Reference Material
+### Reference Material
 - [Ethereum Whitepaper](https://github.com/ethereum/wiki/wiki/White-Paper)
 - [Apache Spark](https://github.com/apache/spark/)
 - [Apache Cassandra](https://github.com/apache/cassandra)
